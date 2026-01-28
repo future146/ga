@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px 0;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #ffd700;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.subtitle {
+    color: #999;
+    font-size: 0.95rem;
+}
+
+.days-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.day-card {
+    background: linear-gradient(145deg, #2a2a2a, #1f1f1f);
+    border: 2px solid #3a3a3a;
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.day-card:hover {
+    transform: translateY(-5px);
+    border-color: #ffd700;
+    box-shadow: 0 6px 25px rgba(255, 215, 0, 0.3);
+}
+
+.day-card.rest-day {
+    opacity: 0.7;
+    border-color: #555555;
+}
+
+.day-card.rest-day:hover {
+    border-color: #777;
+    box-shadow: 0 6px 25px rgba(119, 119, 119, 0.2);
+}
+
+.day-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.day-card.rest-day .day-number {
+    color: #ffd700;
+}
+
+.day-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.exercises-count {
+    font-size: 0.85rem;
+    color: #999;
+}
+
+.back-button {
+    background: linear-gradient(145deg, #3a3a3a, #2a2a2a);
+    border: 2px solid #ffd700;
+    color: #ffd700;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background: #ffd700;
+    color: #1a1a1a;
+    transform: scale(1.05);
+}
+
+.exercises-header {
+    color: #ffd700;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #3a3a3a;
+}
+
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.info-card {
+    background: linear-gradient(145deg, #2a2a2a, #1f1f1f);
+    border: 1px solid #3a3a3a;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.info-label {
+    font-size: 0.75rem;
+    color: #999;
+    margin-bottom: 5px;
+}
+
+.info-value {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.exercises-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.exercise-card {
+    background: linear-gradient(145deg, #2a2a2a, #1f1f1f);
+    border: 2px solid #3a3a3a;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.exercise-card:hover {
+    border-color: #ffd700;
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.2);
+}
+
+.exercise-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.exercise-name {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.exercise-number {
+    background: #ffd700;
+    color: #1a1a1a;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.exercise-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.detail-item {
+    background: #1a1a1a;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #3a3a3a;
+}
+
+.detail-label {
+    font-size: 0.75rem;
+    color: #999;
+    margin-bottom: 3px;
+}
+
+.detail-value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.video-link {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    background: linear-gradient(145deg, #ffd700, #ffed4e);
+    color: #1a1a1a;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.video-link:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+}
+
+.video-link.disabled {
+    background: linear-gradient(145deg, #3a3a3a, #2a2a2a);
+    color: #666;
+    cursor: not-allowed;
+}
+
+.video-link.disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.rest-message {
+    background: linear-gradient(145deg, #2a2a2a, #1f1f1f);
+    border: 2px solid #555;
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.rest-message h3 {
+    color: #888;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.rest-message p {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .days-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .day-number {
+        font-size: 2rem;
+    }
+
+    .day-title {
+        font-size: 0.9rem;
+    }
+
+    .info-cards {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .info-card {
+        padding: 10px;
+    }
+
+    .info-value {
+        font-size: 1rem;
+    }
+
+    .exercise-header {
+        flex-direction: row;
+    }
+
+    .exercise-name {
+        font-size: 1rem;
+    }
+}
+
+.video-link.disabled {
+  background: #444;
+  color: #777;
+  cursor: not-allowed;
+}
+.video-link {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 8px;
+  font-size: 0.7rem;
+  background: #2a2a2a;
+  color: #ffd700;
+  border: 1px solid #444;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.video-link:hover {
+  background: #ffd700;
+  color: #1a1a1a;
+}
+
+.video-link.disabled {
+  background: #1f1f1f;
+  color: #666;
+  border-color: #333;
+  cursor: not-allowed;
+}
+
+.video-link.disabled:hover {
+  background: #1f1f1f;
+  color: #666;
+}
